@@ -1,0 +1,147 @@
+{
+ "seed": 202649,
+ "generations": 4,
+ "population": 24,
+ "gamesPerCandidate": 12,
+ "history": [
+  {
+   "generation": 1,
+   "bestWins": 13,
+   "meanWins": 0.46,
+   "games": 16
+  },
+  {
+   "generation": 2,
+   "bestWins": 13,
+   "meanWins": 0.67,
+   "games": 16
+  },
+  {
+   "generation": 3,
+   "bestWins": 15,
+   "meanWins": 0.65,
+   "games": 16
+  },
+  {
+   "generation": 4,
+   "bestWins": 14,
+   "meanWins": 0.71,
+   "games": 16
+  }
+ ],
+ "gate": {
+  "games": 64,
+  "tunedWins": 51,
+  "winRate": 0.797,
+  "ciLow": 0.683,
+  "ciHigh": 0.877,
+  "passed": true
+ },
+ "topDecks": [
+  {
+   "origin": "mut-g3:mut-g2:mut-g1:panel:panel-13.txt",
+   "signature": "fcb95adf",
+   "cards": {
+    "2011": 4,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2637": 4,
+    "2640": 4,
+    "2650": 3,
+    "2654": 4,
+    "2801": 4,
+    "2805": 3,
+    "2809": 1,
+    "3068": 4,
+    "3436": 1,
+    "3443": 3,
+    "3445": 1
+   },
+   "inks": [],
+   "trainWins": 15,
+   "trainGames": 16
+  },
+  {
+   "origin": "elite-g3:mut-g2:mut-g1:panel:panel-13.txt",
+   "signature": "382778df",
+   "cards": {
+    "2011": 3,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2637": 4,
+    "2640": 4,
+    "2650": 3,
+    "2654": 4,
+    "2801": 4,
+    "2805": 3,
+    "2809": 1,
+    "3068": 4,
+    "3436": 1,
+    "3443": 4,
+    "3445": 1
+   },
+   "inks": [],
+   "trainWins": 13,
+   "trainGames": 16
+  },
+  {
+   "origin": "elite-g3:mut-g2:mut-g1:panel:panel-13.txt",
+   "signature": "fccbffd4",
+   "cards": {
+    "2011": 4,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2637": 4,
+    "2640": 3,
+    "2650": 4,
+    "2654": 4,
+    "2801": 4,
+    "2805": 3,
+    "2809": 1,
+    "3068": 4,
+    "3436": 1,
+    "3443": 4
+   },
+   "inks": [],
+   "trainWins": 13,
+   "trainGames": 16
+  },
+  {
+   "origin": "mut-g3:mut-g2:elite-g1:mut:panel:panel-07.txt",
+   "signature": "9264f285",
+   "cards": {
+    "1960": 4,
+    "1972": 4,
+    "1982": 3,
+    "2218": 4,
+    "2244": 4,
+    "2249": 4,
+    "2469": 4,
+    "2476": 4,
+    "2500": 4,
+    "2501": 4,
+    "2523": 2,
+    "2726": 4,
+    "2775": 4,
+    "2777": 4,
+    "2986": 4,
+    "3005": 3
+   },
+   "inks": [],
+   "trainWins": 13,
+   "trainGames": 16
+  }
+ ]
+}

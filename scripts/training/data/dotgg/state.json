@@ -1,6 +1,6 @@
 {
- "lastSyncedAt": "2026-11-19T13:32:45.709Z",
- "lastEventDate": "2025-11-17",
+ "lastSyncedAt": "2026-11-30T13:29:00.686Z",
+ "lastEventDate": "2026-11-28",
  "pending": [],
  "events": {
   "mulligan-challenge-25": {
@@ -7841,6 +7841,61 @@
   "set-championship-st-roma": {
    "date": "2024-04-20",
    "decklistCount": 17,
+   "complete": true
+  },
+  "attack-of-the-vine-1k": {
+   "date": "2026-11-28",
+   "decklistCount": 34,
+   "complete": true
+  },
+  "ink-hearts-constructed-saga-v2": {
+   "date": "2026-11-28",
+   "decklistCount": 1,
+   "complete": true
+  },
+  "trading-card-genies-lorcana-tournament": {
+   "date": "2026-11-28",
+   "decklistCount": 39,
+   "complete": true
+  },
+  "feast-of-champions-core-swiss": {
+   "date": "2026-11-22",
+   "decklistCount": 16,
+   "complete": true
+  },
+  "goodgames-ccq-championship-switzerland-bern": {
+   "date": "2026-11-22",
+   "decklistCount": 1,
+   "complete": true
+  },
+  "once-upon-a-ccq-at-last-stand": {
+   "date": "2026-11-21",
+   "decklistCount": 129,
+   "complete": true
+  },
+  "win-a-box-5929": {
+   "date": "2026-11-14",
+   "decklistCount": 10,
+   "complete": true
+  },
+  "ink-inc-open-hyperia-city-5k-scaling": {
+   "date": "2026-11-14",
+   "decklistCount": 84,
+   "complete": true
+  },
+  "2026-2027-season-of-villainy-brisbane-challenge-championship-qualifier": {
+   "date": "2026-11-13",
+   "decklistCount": 19,
+   "complete": true
+  },
+  "dlc-london-main-event-1": {
+   "date": "2026-11-13",
+   "decklistCount": 19,
+   "complete": true
+  },
+  "frannn-presents-hyperia-city-tours-a-dual-case-event": {
+   "date": "2026-11-08",
+   "decklistCount": 55,
    "complete": true
   }
  }
