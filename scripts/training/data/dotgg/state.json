@@ -1,6 +1,6 @@
 {
- "lastSyncedAt": "2026-11-19T13:32:45.709Z",
- "lastEventDate": "2025-11-17",
+ "lastSyncedAt": "2026-12-07T13:11:43.068Z",
+ "lastEventDate": "2026-12-04",
  "pending": [],
  "events": {
   "mulligan-challenge-25": {
@@ -7841,6 +7841,76 @@
   "set-championship-st-roma": {
    "date": "2024-04-20",
    "decklistCount": 17,
+   "complete": true
+  },
+  "disney-lorcana-world-championship": {
+   "date": "2026-12-04",
+   "decklistCount": 38,
+   "complete": true
+  },
+  "disney-lorcana-world-championship-super-sealed-decklist-submission": {
+   "date": "2026-12-04",
+   "decklistCount": 38,
+   "complete": true
+  },
+  "swiss-unity-league-championship-2026": {
+   "date": "2026-11-29",
+   "decklistCount": 20,
+   "complete": true
+  },
+  "disney-lorcana-ccq-at-tri-county-collectibles-fenton-mi": {
+   "date": "2026-11-28",
+   "decklistCount": 120,
+   "complete": true
+  },
+  "attack-of-the-vine-1k": {
+   "date": "2026-11-28",
+   "decklistCount": 34,
+   "complete": true
+  },
+  "ink-hearts-constructed-saga-v2": {
+   "date": "2026-11-28",
+   "decklistCount": 1,
+   "complete": true
+  },
+  "trading-card-genies-lorcana-tournament": {
+   "date": "2026-11-28",
+   "decklistCount": 39,
+   "complete": true
+  },
+  "road-to-lorcana-6-saison-14": {
+   "date": "2026-11-27",
+   "decklistCount": 10,
+   "complete": true
+  },
+  "feast-of-champions-core-swiss": {
+   "date": "2026-11-22",
+   "decklistCount": 16,
+   "complete": true
+  },
+  "goodgames-ccq-championship-switzerland-bern": {
+   "date": "2026-11-22",
+   "decklistCount": 1,
+   "complete": true
+  },
+  "ccq-im-museum-ravensburger": {
+   "date": "2026-11-21",
+   "decklistCount": 8,
+   "complete": true
+  },
+  "road-to-lorcana-5-saison-14": {
+   "date": "2026-11-21",
+   "decklistCount": 14,
+   "complete": true
+  },
+  "once-upon-a-ccq-at-last-stand": {
+   "date": "2026-11-21",
+   "decklistCount": 129,
+   "complete": true
+  },
+  "win-a-box-5929": {
+   "date": "2026-11-14",
+   "decklistCount": 10,
    "complete": true
   }
  }
