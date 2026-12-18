@@ -1,6 +1,6 @@
 {
- "lastSyncedAt": "2026-12-18T15:12:19.002Z",
- "lastEventDate": "2025-07-31",
+ "lastSyncedAt": "2026-12-18T15:54:08.814Z",
+ "lastEventDate": "2025-11-06",
  "pending": [],
  "events": {
   "209232": {
@@ -123,6 +123,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "258654": {
+   "date": "2025-10-08",
+   "decklistCount": 0,
+   "complete": true
+  },
   "259187": {
    "date": "2025-05-30",
    "decklistCount": 0,
@@ -165,6 +170,11 @@
   },
   "265318": {
    "date": "2025-05-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "268730": {
+   "date": "2025-10-25",
    "decklistCount": 0,
    "complete": true
   },
@@ -2538,6 +2548,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "312182": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
   "312227": {
    "date": "2025-06-22",
    "decklistCount": 0,
@@ -3165,6 +3180,11 @@
   },
   "314595": {
    "date": "2025-06-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "314625": {
+   "date": "2025-09-21",
    "decklistCount": 0,
    "complete": true
   },
@@ -4320,6 +4340,11 @@
   },
   "316620": {
    "date": "2025-05-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "316622": {
+   "date": "2025-08-29",
    "decklistCount": 0,
    "complete": true
   },
@@ -7620,6 +7645,11 @@
   },
   "320021": {
    "date": "2025-06-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "320026": {
+   "date": "2025-09-20",
    "decklistCount": 0,
    "complete": true
   },
@@ -11323,6 +11353,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "324427": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
   "324431": {
    "date": "2025-06-10",
    "decklistCount": 0,
@@ -14983,6 +15018,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "330193": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
   "330198": {
    "date": "2025-06-22",
    "decklistCount": 0,
@@ -15040,6 +15080,11 @@
   },
   "330257": {
    "date": "2025-07-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "330267": {
+   "date": "2025-08-31",
    "decklistCount": 0,
    "complete": true
   },
@@ -17158,6 +17203,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "333804": {
+   "date": "2025-09-27",
+   "decklistCount": 0,
+   "complete": true
+  },
   "333805": {
    "date": "2025-06-29",
    "decklistCount": 0,
@@ -17333,6 +17383,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "334305": {
+   "date": "2025-09-06",
+   "decklistCount": 277,
+   "complete": true
+  },
   "334308": {
    "date": "2025-06-30",
    "decklistCount": 0,
@@ -17505,6 +17560,21 @@
   },
   "334699": {
    "date": "2025-07-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "334722": {
+   "date": "2025-08-31",
+   "decklistCount": 6,
+   "complete": true
+  },
+  "334726": {
+   "date": "2025-08-30",
+   "decklistCount": 10,
+   "complete": true
+  },
+  "334760": {
+   "date": "2025-09-07",
    "decklistCount": 0,
    "complete": true
   },
@@ -17718,8 +17788,18 @@
    "decklistCount": 0,
    "complete": true
   },
+  "335184": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
   "335187": {
    "date": "2025-07-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "335188": {
+   "date": "2025-09-07",
    "decklistCount": 0,
    "complete": true
   },
@@ -18428,6 +18508,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "337674": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
   "337683": {
    "date": "2025-07-07",
    "decklistCount": 0,
@@ -18926,6 +19011,16 @@
   "338923": {
    "date": "2025-07-10",
    "decklistCount": 0,
+   "complete": true
+  },
+  "338926": {
+   "date": "2025-09-27",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "338931": {
+   "date": "2025-09-28",
+   "decklistCount": 53,
    "complete": true
   },
   "338942": {
@@ -20718,6 +20813,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "346176": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
   "346199": {
    "date": "2025-07-27",
    "decklistCount": 0,
@@ -20803,6 +20903,11 @@
    "decklistCount": 0,
    "complete": true
   },
+  "346391": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
   "346505": {
    "date": "2025-07-28",
    "decklistCount": 0,
@@ -20830,6 +20935,11 @@
   },
   "346664": {
    "date": "2025-07-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "346694": {
+   "date": "2025-09-13",
    "decklistCount": 0,
    "complete": true
   },
@@ -20870,6 +20980,11 @@
   },
   "346945": {
    "date": "2025-07-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "346983": {
+   "date": "2025-09-14",
    "decklistCount": 0,
    "complete": true
   },
@@ -21000,6 +21115,2876 @@
   },
   "347898": {
    "date": "2025-07-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "348219": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "348797": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "349547": {
+   "date": "2025-09-06",
+   "decklistCount": 2,
+   "complete": true
+  },
+  "349797": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "351171": {
+   "date": "2025-09-14",
+   "decklistCount": 16,
+   "complete": true
+  },
+  "351234": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "351249": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "351252": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "351253": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "351254": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "352383": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "352386": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "353993": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354047": {
+   "date": "2025-09-14",
+   "decklistCount": 24,
+   "complete": true
+  },
+  "354474": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354552": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354571": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354572": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354606": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354683": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "354911": {
+   "date": "2025-09-11",
+   "decklistCount": 122,
+   "complete": true
+  },
+  "355020": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "355382": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "355781": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "355784": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "356343": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "356420": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357123": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357269": {
+   "date": "2025-10-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357723": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357848": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357910": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357930": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357952": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357958": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357961": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357967": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357973": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357978": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357979": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357984": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357988": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357993": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357995": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "357996": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358001": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358004": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358005": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358008": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358010": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358012": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358016": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358022": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358023": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358036": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358040": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358041": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358053": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358060": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358063": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358066": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358069": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358076": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358082": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358117": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358139": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358169": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358171": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358191": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358193": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358206": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358217": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358226": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358227": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358228": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358230": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358254": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358282": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358289": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358314": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358329": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358332": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358335": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358349": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358356": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358360": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358375": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358376": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358397": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358401": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358407": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358410": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358425": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358429": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358441": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358454": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358465": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358473": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358474": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358483": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358503": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358518": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358530": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358550": {
+   "date": "2025-08-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358598": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358608": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358632": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358638": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358643": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358650": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358654": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358656": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358661": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358664": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358685": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358687": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358705": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358708": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358733": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358770": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358792": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358810": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358833": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358840": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358865": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358866": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358874": {
+   "date": "2025-08-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "358885": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359188": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359498": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359562": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359597": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359599": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359607": {
+   "date": "2025-08-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359620": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359643": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359646": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359682": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359685": {
+   "date": "2025-09-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359694": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359697": {
+   "date": "2025-09-07",
+   "decklistCount": 13,
+   "complete": true
+  },
+  "359698": {
+   "date": "2025-09-06",
+   "decklistCount": 5,
+   "complete": true
+  },
+  "359813": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359817": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359899": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359924": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "359927": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360079": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360109": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360115": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360119": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360142": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360276": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360496": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360511": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360513": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360544": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360545": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360559": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360560": {
+   "date": "2025-09-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360612": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360830": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360954": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "360974": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361162": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361219": {
+   "date": "2025-09-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361302": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361365": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361512": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361643": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361661": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361721": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361754": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361776": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361829": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361898": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361913": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "361927": {
+   "date": "2025-09-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362029": {
+   "date": "2025-09-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362055": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362092": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362130": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362193": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362203": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362210": {
+   "date": "2025-09-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362211": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362255": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362332": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362341": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362374": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362379": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362380": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362401": {
+   "date": "2025-09-13",
+   "decklistCount": 29,
+   "complete": true
+  },
+  "362403": {
+   "date": "2025-09-19",
+   "decklistCount": 32,
+   "complete": true
+  },
+  "362404": {
+   "date": "2025-09-27",
+   "decklistCount": 16,
+   "complete": true
+  },
+  "362406": {
+   "date": "2025-10-03",
+   "decklistCount": 14,
+   "complete": true
+  },
+  "362408": {
+   "date": "2025-10-11",
+   "decklistCount": 29,
+   "complete": true
+  },
+  "362409": {
+   "date": "2025-10-17",
+   "decklistCount": 18,
+   "complete": true
+  },
+  "362410": {
+   "date": "2025-10-25",
+   "decklistCount": 20,
+   "complete": true
+  },
+  "362411": {
+   "date": "2025-10-31",
+   "decklistCount": 18,
+   "complete": true
+  },
+  "362414": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362421": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362425": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362445": {
+   "date": "2025-09-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362448": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362489": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362501": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362581": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362602": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362665": {
+   "date": "2025-09-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362667": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362760": {
+   "date": "2025-09-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362767": {
+   "date": "2025-09-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362778": {
+   "date": "2025-09-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362848": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362849": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362850": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362853": {
+   "date": "2025-09-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "362876": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363078": {
+   "date": "2025-09-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363084": {
+   "date": "2025-09-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363098": {
+   "date": "2025-09-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363191": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363212": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363357": {
+   "date": "2025-09-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363386": {
+   "date": "2025-09-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363400": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363441": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363454": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363537": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363556": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363586": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363590": {
+   "date": "2025-09-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363597": {
+   "date": "2025-09-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363646": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363657": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363731": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363849": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363919": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363965": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363980": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363981": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "363996": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364000": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364007": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364024": {
+   "date": "2025-09-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364061": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364088": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364089": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364094": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364211": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364212": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364250": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364275": {
+   "date": "2025-09-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364283": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364461": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364498": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364546": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364573": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364586": {
+   "date": "2025-09-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364597": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364655": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364901": {
+   "date": "2025-09-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364905": {
+   "date": "2025-09-15",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364906": {
+   "date": "2025-09-15",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "364922": {
+   "date": "2025-09-15",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365018": {
+   "date": "2025-09-22",
+   "decklistCount": 103,
+   "complete": true
+  },
+  "365022": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365095": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365118": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365125": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365145": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365160": {
+   "date": "2025-09-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365188": {
+   "date": "2025-09-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365202": {
+   "date": "2025-09-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365213": {
+   "date": "2025-11-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365217": {
+   "date": "2025-09-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365231": {
+   "date": "2025-09-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365265": {
+   "date": "2025-09-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365417": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365431": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365457": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365490": {
+   "date": "2025-09-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365641": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365644": {
+   "date": "2025-09-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365649": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365662": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365825": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365846": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365849": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365925": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365934": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365936": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365954": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "365980": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366044": {
+   "date": "2025-09-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366059": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366065": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366171": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366205": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366223": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366225": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366233": {
+   "date": "2025-09-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366243": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366255": {
+   "date": "2025-09-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366411": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366418": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366496": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366498": {
+   "date": "2025-09-22",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366506": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366513": {
+   "date": "2025-09-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "366719": {
+   "date": "2025-09-22",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367033": {
+   "date": "2025-09-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367035": {
+   "date": "2025-09-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367064": {
+   "date": "2025-09-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367137": {
+   "date": "2025-09-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367189": {
+   "date": "2025-09-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367213": {
+   "date": "2025-09-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367307": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367391": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367441": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367604": {
+   "date": "2025-09-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367625": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367689": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367711": {
+   "date": "2025-09-27",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367755": {
+   "date": "2025-09-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367783": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367786": {
+   "date": "2025-09-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367895": {
+   "date": "2025-09-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367916": {
+   "date": "2025-09-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "367976": {
+   "date": "2025-09-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368056": {
+   "date": "2025-09-27",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368300": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368359": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368395": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368412": {
+   "date": "2025-09-27",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368426": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368429": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368442": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368451": {
+   "date": "2025-09-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368514": {
+   "date": "2025-09-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368623": {
+   "date": "2025-09-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368740": {
+   "date": "2025-09-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368976": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "368999": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369084": {
+   "date": "2025-09-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369088": {
+   "date": "2025-09-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369187": {
+   "date": "2025-10-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369325": {
+   "date": "2025-09-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369334": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369383": {
+   "date": "2025-10-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369462": {
+   "date": "2025-10-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369583": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369603": {
+   "date": "2025-10-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369778": {
+   "date": "2025-10-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369786": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369808": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369864": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369962": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "369966": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370047": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370091": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370153": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370160": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370161": {
+   "date": "2025-10-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370164": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370165": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370167": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370170": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370172": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370174": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370176": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370177": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370180": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370181": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370184": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370196": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370211": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370212": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370235": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370239": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370248": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370257": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370266": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370269": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370293": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370298": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370309": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370317": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370328": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370340": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370341": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370343": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370358": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370404": {
+   "date": "2025-10-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370411": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370447": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370461": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370465": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370466": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370467": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370469": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370471": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370473": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370475": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370489": {
+   "date": "2025-10-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370498": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370517": {
+   "date": "2025-10-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370534": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370554": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370612": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370619": {
+   "date": "2025-10-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370720": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370797": {
+   "date": "2025-10-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "370857": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371020": {
+   "date": "2025-10-07",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371063": {
+   "date": "2025-10-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371093": {
+   "date": "2025-10-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371143": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371274": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371310": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371342": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371380": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371443": {
+   "date": "2025-10-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371470": {
+   "date": "2025-10-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371474": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371539": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371562": {
+   "date": "2025-10-08",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371745": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371761": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371810": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371872": {
+   "date": "2025-10-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371886": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371938": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "371976": {
+   "date": "2025-10-09",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372062": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372077": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372088": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372089": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372168": {
+   "date": "2025-10-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372196": {
+   "date": "2025-10-10",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372225": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372335": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372339": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372362": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372364": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372368": {
+   "date": "2025-10-12",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372369": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372370": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372421": {
+   "date": "2025-10-11",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372429": {
+   "date": "2025-10-18",
+   "decklistCount": 5,
+   "complete": true
+  },
+  "372733": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372747": {
+   "date": "2025-10-13",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "372929": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373019": {
+   "date": "2025-10-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373038": {
+   "date": "2025-10-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373045": {
+   "date": "2025-10-14",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373092": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373093": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373222": {
+   "date": "2025-10-15",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373314": {
+   "date": "2025-10-15",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373331": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373353": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373401": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373424": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373589": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373602": {
+   "date": "2025-10-18",
+   "decklistCount": 15,
+   "complete": true
+  },
+  "373603": {
+   "date": "2025-10-18",
+   "decklistCount": 1,
+   "complete": true
+  },
+  "373754": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373762": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373839": {
+   "date": "2025-10-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373847": {
+   "date": "2025-10-16",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373868": {
+   "date": "2025-10-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373966": {
+   "date": "2025-10-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "373976": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374037": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374042": {
+   "date": "2025-10-17",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374062": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374064": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374128": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374173": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374196": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374197": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374201": {
+   "date": "2025-10-18",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374278": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374284": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374288": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374290": {
+   "date": "2025-10-19",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374320": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374437": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374445": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374458": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374466": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374490": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374501": {
+   "date": "2025-11-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374575": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374586": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374617": {
+   "date": "2025-10-20",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374859": {
+   "date": "2025-10-21",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "374932": {
+   "date": "2025-10-22",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375079": {
+   "date": "2025-10-22",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375109": {
+   "date": "2025-10-22",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375181": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375182": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375207": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375279": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375325": {
+   "date": "2025-10-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375408": {
+   "date": "2025-10-23",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375447": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375528": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375607": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375643": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375706": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375709": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375717": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375722": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375727": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375737": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375776": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375787": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375812": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375816": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375825": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375829": {
+   "date": "2025-10-24",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375902": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375964": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375968": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375973": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375980": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375983": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375991": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "375994": {
+   "date": "2025-10-25",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376033": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376153": {
+   "date": "2025-10-26",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376208": {
+   "date": "2025-11-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376229": {
+   "date": "2025-10-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376265": {
+   "date": "2025-10-27",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376648": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376651": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376685": {
+   "date": "2025-10-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376723": {
+   "date": "2025-10-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376754": {
+   "date": "2025-10-28",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376763": {
+   "date": "2025-10-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376863": {
+   "date": "2025-10-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "376867": {
+   "date": "2025-10-29",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "377299": {
+   "date": "2025-10-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "377455": {
+   "date": "2025-10-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "377707": {
+   "date": "2025-10-30",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "377910": {
+   "date": "2025-10-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "377980": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "378204": {
+   "date": "2025-10-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "378656": {
+   "date": "2025-10-31",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "378786": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "378819": {
+   "date": "2025-11-01",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "378855": {
+   "date": "2025-11-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379036": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379167": {
+   "date": "2025-11-02",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379326": {
+   "date": "2025-11-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379457": {
+   "date": "2025-11-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379603": {
+   "date": "2025-11-03",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379808": {
+   "date": "2025-11-04",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "379953": {
+   "date": "2025-11-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380353": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380386": {
+   "date": "2025-11-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380470": {
+   "date": "2025-11-05",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380485": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380522": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380525": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380583": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380636": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380810": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380827": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380878": {
+   "date": "2025-11-06",
+   "decklistCount": 0,
+   "complete": true
+  },
+  "380915": {
+   "date": "2025-11-06",
    "decklistCount": 0,
    "complete": true
   }
