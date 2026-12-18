@@ -1,77 +1,7 @@
 {
- "lastSyncedAt": "2026-12-18T12:30:37.316Z",
+ "lastSyncedAt": "2026-12-18T12:47:01.657Z",
  "lastEventDate": "2026-12-18",
  "pending": [
-  {
-   "id": "torneo-lorcana-2",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "lorcana-prerlease",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "pre-release-hyperia-city",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "great-hunny-rescue",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "lorcanaset",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "lorcana-demo",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "lorcana-2v2",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "ligaspieltag-lorcana-21022026",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "nxt-legaci-lorcana-5",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "nxt-legaci-lorcana-4",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "nxt-legaci-lorcana-3",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "nxt-legaci-lorcana-1",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "nxt-legaci-lorcana",
-   "reason": "incomplete",
-   "attempts": 2
-  },
-  {
-   "id": "lorcana-4",
-   "reason": "incomplete",
-   "attempts": 2
-  },
   {
    "id": "lorcana-1217",
    "reason": "incomplete",
@@ -81,9 +11,99 @@
    "id": "torneo-my-little-pony",
    "reason": "incomplete",
    "attempts": 1
+  },
+  {
+   "id": "torneo-lorcana-2",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcana-prerlease",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcana-hyperia-prerelease",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "pre-release-hyperia-city",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "great-hunny-rescue",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcanaset",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcana-demo",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcana-2v2",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "ligaspieltag-lorcana-21022026",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "nxt-legaci-lorcana-5",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "nxt-legaci-lorcana-4",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "nxt-legaci-lorcana-3",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "nxt-legaci-lorcana-1",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "nxt-legaci-lorcana",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "lorcana-4",
+   "reason": "incomplete",
+   "attempts": 1
   }
  ],
  "events": {
+  "lorcana-1217": {
+   "date": "2026-12-18",
+   "decklistCount": 0,
+   "complete": false
+  },
+  "torneo-my-little-pony": {
+   "date": "2026-12-12",
+   "decklistCount": 0,
+   "complete": false
+  },
+  "disney-lorcana-10000-cash-tournament-pro-play-summit-2": {
+   "date": "2026-12-12",
+   "decklistCount": 40,
+   "complete": true
+  },
   "torneo-lorcana-2": {
    "date": "2026-11-03",
    "decklistCount": 0,
@@ -91,6 +111,11 @@
   },
   "lorcana-prerlease": {
    "date": "2026-10-22",
+   "decklistCount": 0,
+   "complete": false
+  },
+  "lorcana-hyperia-prerelease": {
+   "date": "2026-10-17",
    "decklistCount": 0,
    "complete": false
   },
@@ -208,21 +233,6 @@
    "date": "2025-11-22",
    "decklistCount": 0,
    "complete": false
-  },
-  "lorcana-1217": {
-   "date": "2026-12-18",
-   "decklistCount": 0,
-   "complete": false
-  },
-  "torneo-my-little-pony": {
-   "date": "2026-12-12",
-   "decklistCount": 0,
-   "complete": false
-  },
-  "disney-lorcana-10000-cash-tournament-pro-play-summit-2": {
-   "date": "2026-12-12",
-   "decklistCount": 40,
-   "complete": true
   }
  }
 }
