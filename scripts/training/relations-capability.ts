@@ -260,7 +260,10 @@ export function quantizeEmbeddings(
   for (const [id, v] of [...vectors.entries()].sort((a, b) => a[0] - b[0])) {
     let maxAbs = 0;
     for (let d = 0; d < dim; d++) maxAbs = Math.max(maxAbs, Math.abs(v[d]!));
-    const scale = maxAbs > 0 ? maxAbs / 32767 : 1;
+    // 4 significant digits: full-precision scales (~22 chars × 3k vectors) blew
+    // the artifact's 300 KB gzip budget. ≤0.01% scale error is under the int16
+    // step's own resolution, and the client's cosine decode is scale-invariant.
+    const scale = Number((maxAbs > 0 ? maxAbs / 32767 : 1).toPrecision(4));
     const buf = new ArrayBuffer(dim * 2);
     const view = new DataView(buf);
     for (let d = 0; d < dim; d++) {
