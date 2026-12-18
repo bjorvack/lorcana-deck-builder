@@ -1,6 +1,6 @@
 {
- "lastSyncedAt": "2026-12-07T13:11:43.068Z",
- "lastEventDate": "2026-12-04",
+ "lastSyncedAt": "2026-12-14T19:06:02.783Z",
+ "lastEventDate": "2026-12-05",
  "pending": [],
  "events": {
   "mulligan-challenge-25": {
@@ -7931,6 +7931,36 @@
   "road-to-lorcana-5-saison-14": {
    "date": "2026-11-21",
    "decklistCount": 14,
+   "complete": true
+  },
+  "pax-unplugged-sat-12pm-ccq-challenge-championship-qualifier": {
+   "date": "2026-12-05",
+   "decklistCount": 9,
+   "complete": true
+  },
+  "32-manga-barcelona-challenge-championship-qualifier": {
+   "date": "2026-12-05",
+   "decklistCount": 14,
+   "complete": true
+  },
+  "dual-case-tournament": {
+   "date": "2026-12-05",
+   "decklistCount": 38,
+   "complete": true
+  },
+  "ccq-glasgow-2026": {
+   "date": "2026-12-05",
+   "decklistCount": 72,
+   "complete": true
+  },
+  "portugal-open-final-stage": {
+   "date": "2026-12-05",
+   "decklistCount": 31,
+   "complete": true
+  },
+  "uninkables-masters-tournament-iii": {
+   "date": "2026-11-29",
+   "decklistCount": 60,
    "complete": true
   }
  }
