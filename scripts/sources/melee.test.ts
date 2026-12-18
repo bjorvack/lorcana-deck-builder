@@ -51,6 +51,17 @@ describe('parseDecklistHtml', () => {
       { name: "How Far I'll Go", count: 2 },
     ]);
   });
+  it('strips the stray slashes melee imports leave in card names', () => {
+    const html =
+      `<span class="decklist-record-quantity">4</span>` +
+      `<span class="decklist-record-name">Cursed Merfolk -/ Ursula&#x27;s Handiwork/</span>` +
+      `<span class="decklist-record-quantity">4</span>` +
+      `<span class="decklist-record-name">Goofy | Super Goof</span>`;
+    expect(parseDecklistHtml(html)).toEqual([
+      { name: "Cursed Merfolk - Ursula's Handiwork", count: 4 },
+      { name: 'Goofy - Super Goof', count: 4 },
+    ]);
+  });
 });
 
 describe('extractRoundIds / isDecklistEnabled', () => {

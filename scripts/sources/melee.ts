@@ -188,7 +188,9 @@ const decodeEntities = (s: string): string =>
     .replace(/&amp;/gi, '&');
 
 /** card lines: <span class="decklist-record-quantity">4</span> …
- *  <span class="decklist-record-name">Pawpsicle</span> */
+ *  <span class="decklist-record-name">Pawpsicle</span>. Names can carry stray
+ *  slashes from organizer imports ("Cursed Merfolk -/ Ursula's Handiwork/")
+ *  — no Lorcana name contains '/', so they are stripped. */
 export function parseDecklistHtml(
   html: string,
 ): { name: string; count: number }[] {
@@ -196,7 +198,11 @@ export function parseDecklistHtml(
   const re =
     /decklist-record-quantity">(\d+)<[\s\S]{0,200}?decklist-record-name">([^<]+)</g;
   for (const m of html.matchAll(re)) {
-    const name = decodeEntities(m[2]!).replace(/\s+/g, ' ').trim();
+    const name = decodeEntities(m[2]!)
+      .replace(/\//g, ' ')
+      .replace(/\|/g, ' - ')
+      .replace(/\s+/g, ' ')
+      .trim();
     if (name) out.push({ name, count: Number(m[1]) });
   }
   return out;
@@ -328,8 +334,18 @@ export async function syncMelee(opts: MeleeOptions): Promise<{
         },
         ...init,
       });
-      if ((res.status === 403 || res.status === 429) && attempt < 2) {
-        await sleep(30_000 * (attempt + 1));
+      if (
+        (res.status === 403 || res.status === 429 || res.status === 503) &&
+        attempt < 2
+      ) {
+        // WAF/rate-limit responses: honor Retry-After, else back off hard
+        const ra = Number(res.headers.get('retry-after'));
+        const waitSec =
+          Number.isFinite(ra) && ra > 0
+            ? Math.min(ra, 120)
+            : 30 * (attempt + 1);
+        log(`melee ${res.status} on ${url} — backing off ${waitSec}s`);
+        await sleep(waitSec * 1000);
         continue;
       }
       if (!res.ok) throw new Error(`melee ${res.status}: ${url}`);
@@ -350,18 +366,40 @@ export async function syncMelee(opts: MeleeOptions): Promise<{
     } catch {
       /* fetch below */
     }
-    const res = await fetchImpl(STANDINGS_URL, {
-      method: 'POST',
-      headers: {
-        'User-Agent': UA,
-        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-        Referer: VIEW_URL(tournamentId),
-        'X-Requested-With': 'XMLHttpRequest',
-      },
-      body: standingsPayload(roundId),
-    });
-    if (!res.ok)
-      throw new Error(`melee standings ${res.status} for ${tournamentId}`);
+    let res: Response | undefined;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      res = await fetchImpl(STANDINGS_URL, {
+        method: 'POST',
+        headers: {
+          'User-Agent': UA,
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+          Referer: VIEW_URL(tournamentId),
+          'X-Requested-With': 'XMLHttpRequest',
+        },
+        body: standingsPayload(roundId),
+      });
+      if (
+        (res.status === 403 || res.status === 429 || res.status === 503) &&
+        attempt < 2
+      ) {
+        // WAF/rate-limit responses: honor Retry-After, else back off hard
+        const ra = Number(res.headers.get('retry-after'));
+        const waitSec =
+          Number.isFinite(ra) && ra > 0
+            ? Math.min(ra, 120)
+            : 30 * (attempt + 1);
+        log(
+          `melee standings ${res.status} for ${tournamentId} — backing off ${waitSec}s`,
+        );
+        await sleep(waitSec * 1000);
+        continue;
+      }
+      break;
+    }
+    if (!res || !res.ok)
+      throw new Error(
+        `melee standings ${res?.status ?? 'network'} for ${tournamentId}`,
+      );
     const body = (await res.json()) as
       | { data?: StandingsRow[] }
       | StandingsRow[];
@@ -374,6 +412,12 @@ export async function syncMelee(opts: MeleeOptions): Promise<{
   let fetched = 0;
   let skipped = 0;
   let decklistsFetched = 0;
+  let consecutiveFailures = 0;
+  // WAF circuit breaker: a sustained Cloudflare block would otherwise burn
+  // through every remaining event with futile retries — pause first, then
+  // abort cleanly (state is saved; the run is resumable)
+  const FAILURE_PAUSE = 5;
+  const FAILURE_ABORT = 10;
   const maxEvents = opts.maxEvents ?? Number.POSITIVE_INFINITY;
   const maxDecklists = opts.maxDecklists ?? Number.POSITIVE_INFINITY;
   let sinceSave = 0;
@@ -463,10 +507,26 @@ export async function syncMelee(opts: MeleeOptions): Promise<{
         log(message);
         break; // budget cap — leave the event unrecorded for the next run
       }
-      log(`event ${seedEvent.id} failed: ${message}`);
-      await sleep(5_000);
+      consecutiveFailures++;
+      log(
+        `event ${seedEvent.id} failed (${consecutiveFailures} consecutive): ${message}`,
+      );
+      if (consecutiveFailures >= FAILURE_ABORT) {
+        log(
+          `${FAILURE_ABORT} consecutive failures — aborting (likely WAF block). State saved; rerun to resume.`,
+        );
+        break;
+      }
+      if (consecutiveFailures >= FAILURE_PAUSE) {
+        log(`${FAILURE_PAUSE} consecutive failures — cooling down 10 minutes`);
+        await sleep(10 * 60_000);
+      } else {
+        await sleep(5_000);
+      }
       continue; // not recorded → retried on the next run
     }
+
+    consecutiveFailures = 0;
 
     await writeEventCache(path.join(eventsDir, cacheFile), tournament);
     state.events[seedEvent.id] = {
