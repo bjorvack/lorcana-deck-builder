@@ -1,32 +1,113 @@
 {
- "lastSyncedAt": "2026-11-18T10:03:44.308Z",
- "lastEventDate": "2026-11-03",
- "pending": [],
+ "lastSyncedAt": "2026-12-18T12:30:37.316Z",
+ "lastEventDate": "2026-12-18",
+ "pending": [
+  {
+   "id": "torneo-lorcana-2",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcana-prerlease",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "pre-release-hyperia-city",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "great-hunny-rescue",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcanaset",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcana-demo",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcana-2v2",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "ligaspieltag-lorcana-21022026",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "nxt-legaci-lorcana-5",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "nxt-legaci-lorcana-4",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "nxt-legaci-lorcana-3",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "nxt-legaci-lorcana-1",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "nxt-legaci-lorcana",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcana-4",
+   "reason": "incomplete",
+   "attempts": 2
+  },
+  {
+   "id": "lorcana-1217",
+   "reason": "incomplete",
+   "attempts": 1
+  },
+  {
+   "id": "torneo-my-little-pony",
+   "reason": "incomplete",
+   "attempts": 1
+  }
+ ],
  "events": {
   "torneo-lorcana-2": {
    "date": "2026-11-03",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "lorcana-prerlease": {
    "date": "2026-10-22",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "pre-release-hyperia-city": {
    "date": "2026-10-17",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "great-hunny-rescue": {
    "date": "2026-10-03",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "lorcanaset": {
    "date": "2026-09-27",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "disney-lorcana-2500-cash-tournament-pro-play-summit-1774294858164": {
    "date": "2026-09-27",
@@ -56,7 +137,7 @@
   "lorcana-demo": {
    "date": "2026-06-10",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "wilds-unknown-win-a-case-nexus": {
    "date": "2026-05-16",
@@ -66,7 +147,7 @@
   "lorcana-2v2": {
    "date": "2026-03-15",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "pro-play-summit-pittsburgh-tournament-4": {
    "date": "2026-03-15",
@@ -81,7 +162,7 @@
   "ligaspieltag-lorcana-21022026": {
    "date": "2026-02-21",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "wednesday-lorcana-02112026": {
    "date": "2026-02-12",
@@ -91,17 +172,17 @@
   "nxt-legaci-lorcana-5": {
    "date": "2026-01-06",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "nxt-legaci-lorcana-4": {
    "date": "2025-12-30",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "nxt-legaci-lorcana-3": {
    "date": "2025-12-23",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "saturday-10000-disney-lorcana-tournament": {
    "date": "2025-12-13",
@@ -116,16 +197,31 @@
   "nxt-legaci-lorcana-1": {
    "date": "2025-12-09",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "nxt-legaci-lorcana": {
    "date": "2025-12-03",
    "decklistCount": 0,
-   "complete": true
+   "complete": false
   },
   "lorcana-4": {
    "date": "2025-11-22",
    "decklistCount": 0,
+   "complete": false
+  },
+  "lorcana-1217": {
+   "date": "2026-12-18",
+   "decklistCount": 0,
+   "complete": false
+  },
+  "torneo-my-little-pony": {
+   "date": "2026-12-12",
+   "decklistCount": 0,
+   "complete": false
+  },
+  "disney-lorcana-10000-cash-tournament-pro-play-summit-2": {
+   "date": "2026-12-12",
+   "decklistCount": 40,
    "complete": true
   }
  }
