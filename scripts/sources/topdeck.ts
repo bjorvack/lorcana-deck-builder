@@ -404,11 +404,17 @@ if (
       .collectorNumber,
   }));
   const full = process.argv.includes('--full');
+  // --days N extends a --full backfill beyond the 730-day default (Lorcana
+  // launched 2023-08; 730 days from 2026-12 only reaches back to 2024-12)
+  const daysIndex = process.argv.indexOf('--days');
+  const daysArg = daysIndex >= 0 ? Number(process.argv[daysIndex + 1]) : NaN;
+  const days = Number.isFinite(daysArg) && daysArg > 0 ? daysArg : undefined;
   const { dataset, fetched, skipped } = await syncTopdeck({
     apiKey: key,
     cards,
     datasetPath: path.join(ROOT, 'scripts', 'training', 'data', 'topdeck.json'),
     full,
+    days,
   });
   console.log(
     full
