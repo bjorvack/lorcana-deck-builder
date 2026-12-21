@@ -1,0 +1,146 @@
+{
+ "seed": 202652,
+ "generations": 4,
+ "population": 24,
+ "gamesPerCandidate": 12,
+ "history": [
+  {
+   "generation": 1,
+   "bestWins": 15,
+   "meanWins": 0.53,
+   "games": 16
+  },
+  {
+   "generation": 2,
+   "bestWins": 14,
+   "meanWins": 0.6,
+   "games": 16
+  },
+  {
+   "generation": 3,
+   "bestWins": 16,
+   "meanWins": 0.74,
+   "games": 16
+  },
+  {
+   "generation": 4,
+   "bestWins": 14,
+   "meanWins": 0.77,
+   "games": 16
+  }
+ ],
+ "gate": {
+  "games": 64,
+  "tunedWins": 58,
+  "winRate": 0.906,
+  "ciLow": 0.81,
+  "ciHigh": 0.956,
+  "passed": true
+ },
+ "topDecks": [
+  {
+   "origin": "elite-g3:mut-g2:elite-g1:panel:panel-01.txt",
+   "signature": "f5ade540",
+   "cards": {
+    "2011": 2,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2369": 3,
+    "2379": 3,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2650": 4,
+    "2654": 4,
+    "2801": 3,
+    "2809": 3,
+    "2888": 4,
+    "3056": 2,
+    "3068": 4,
+    "3443": 4
+   },
+   "inks": [],
+   "trainWins": 15,
+   "trainGames": 16
+  },
+  {
+   "origin": "mut-g3:mut-g2:elite-g1:panel:panel-01.txt",
+   "signature": "687ad7de",
+   "cards": {
+    "2011": 2,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2369": 3,
+    "2379": 4,
+    "2549": 3,
+    "2550": 4,
+    "2552": 4,
+    "2650": 4,
+    "2654": 4,
+    "2801": 3,
+    "2809": 3,
+    "2888": 4,
+    "3056": 2,
+    "3068": 4,
+    "3443": 4
+   },
+   "inks": [],
+   "trainWins": 14,
+   "trainGames": 16
+  },
+  {
+   "origin": "mut-g3:mut-g2:elite-g1:panel:panel-01.txt",
+   "signature": "ca2db39e",
+   "cards": {
+    "2011": 2,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2369": 3,
+    "2379": 4,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2650": 4,
+    "2654": 3,
+    "2801": 4,
+    "2809": 3,
+    "2888": 3,
+    "3056": 2,
+    "3068": 4,
+    "3443": 4
+   },
+   "inks": [],
+   "trainWins": 14,
+   "trainGames": 16
+  },
+  {
+   "origin": "mut-g3:mut-g2:elite-g1:panel:panel-01.txt",
+   "signature": "97170b1e",
+   "cards": {
+    "2011": 2,
+    "2020": 4,
+    "2026": 4,
+    "2137": 4,
+    "2369": 3,
+    "2379": 4,
+    "2549": 4,
+    "2550": 4,
+    "2552": 4,
+    "2650": 3,
+    "2654": 4,
+    "2801": 4,
+    "2809": 1,
+    "2888": 4,
+    "3056": 3,
+    "3068": 4,
+    "3443": 4
+   },
+   "inks": [],
+   "trainWins": 14,
+   "trainGames": 16
+  }
+ ]
+}

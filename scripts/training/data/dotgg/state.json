@@ -1,5 +1,5 @@
 {
- "lastSyncedAt": "2026-12-18T12:27:05.562Z",
+ "lastSyncedAt": "2026-12-21T10:30:16.604Z",
  "lastEventDate": "2026-12-05",
  "pending": [],
  "events": {
@@ -7961,6 +7961,31 @@
   "uninkables-masters-tournament-iii": {
    "date": "2026-11-29",
    "decklistCount": 60,
+   "complete": true
+  },
+  "road-to-lorcana-4-saison-14": {
+   "date": "2026-11-13",
+   "decklistCount": 14,
+   "complete": true
+  },
+  "chnordcana-days-4": {
+   "date": "2026-11-07",
+   "decklistCount": 124,
+   "complete": true
+  },
+  "dos-cardcon-ccq": {
+   "date": "2026-11-07",
+   "decklistCount": 199,
+   "complete": true
+  },
+  "enchanted-chronicles-volume-1": {
+   "date": "2026-11-07",
+   "decklistCount": 54,
+   "complete": true
+  },
+  "inkwell-navigators-vi-expedicao-zenith-game-store": {
+   "date": "2026-11-07",
+   "decklistCount": 25,
    "complete": true
   }
  }
