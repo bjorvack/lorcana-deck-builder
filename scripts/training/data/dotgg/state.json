@@ -1,6 +1,6 @@
 {
- "lastSyncedAt": "2026-12-21T10:30:16.604Z",
- "lastEventDate": "2026-12-05",
+ "lastSyncedAt": "2026-12-28T11:16:18.935Z",
+ "lastEventDate": "2026-12-20",
  "pending": [],
  "events": {
   "mulligan-challenge-25": {
@@ -7986,6 +7986,11 @@
   "inkwell-navigators-vi-expedicao-zenith-game-store": {
    "date": "2026-11-07",
    "decklistCount": 25,
+   "complete": true
+  },
+  "conflux-ink-clash-hyperia-city": {
+   "date": "2026-12-20",
+   "decklistCount": 120,
    "complete": true
   }
  }
